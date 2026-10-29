@@ -15,11 +15,11 @@ Checked 10 October 2026. Featured projects were selected and ordered by the lab 
 - Principal Investigator: Zhen Liu.
 - PhD students: Wenqian Zhang and Zhou Jiang.
 - MPhil student: Jinming Ren.
-- The source's combined “Visiting students & research assistants” group includes master's students Yaocheng Guo and Xiangwei Shen, and undergraduates Zihao Zhou, Zhuoran Xia, Jinlong Yang, and Zigeng Xu. These six entries retain the combined group in the content data; their compact visible labels describe their degree level without assigning an unverified appointment type.
+- The source's combined “Visiting students & research assistants” group includes master's students Yaocheng Guo and Xiangwei Shen, and undergraduates Zihao Zhou, Zhuoran Xia, and Zigeng Xu. These five entries retain the combined group in the content data; their compact visible labels describe their degree level without assigning an unverified appointment type.
 - Wenqian Zhang's confirmed personal website: https://godheritage.github.io/AboutMe/. No other student links have been inferred.
 - Zixuan Wang was added by the lab owner on 11 October 2026 as an undergraduate in the research assistants / visiting students group. No personal link was supplied.
 - The owner specified that only PhD and MPhil students are core members. The homepage therefore separates Faculty, Core members, and Research assistants & visiting students.
-- The current team contains eleven people, including the PI. Alumni Qingming Liu, Yuping Zheng, and Bao Li remain separate from the current roster. Zhou Jiang has a single person record as a current PhD student, with his earlier undergraduate-to-PhD transition also shown in Alumni.
+- The current team contains ten people, including the PI. Alumni Qingming Liu, Yuping Zheng, and Bao Li remain separate from the current roster. Zhou Jiang has a single person record as a current PhD student, with his earlier undergraduate-to-PhD transition also shown in Alumni.
 
 ## Alumni
 
