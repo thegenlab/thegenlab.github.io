@@ -519,7 +519,7 @@ h1, h2, h3 { font-family: var(--font); margin: 0; }
 
 /* ---------- Resources ---------- */
 
-.resources { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.resources { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
 .resource {
   display: flex; flex-direction: column; gap: 10px; padding: 22px; min-height: 150px;
   border-radius: var(--radius); background: var(--surface); border: 1px solid var(--line);

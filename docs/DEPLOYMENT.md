@@ -86,7 +86,7 @@ After a real project website is verified, add its URL and code link to `src/cont
 
 ## Generated page: FunCADBench leaderboard
 
-`/funcad/leaderboard/` is the one page here that is not written by hand. `src/projects/funcad/leaderboard/index.html` is built by [thegenlab/funcadbench-leaderboard](https://github.com/thegenlab/funcadbench-leaderboard); that repository's `sync-site` workflow commits a new copy to `main` here, as `github-actions[bot]`, whenever its own `main` changes, which then deploys as usual. It pushes with a write deploy key of this repository (titled `funcadbench-leaderboard sync`) whose private half is that repository's secret `SITE_DEPLOY_KEY`; removing the key stops the sync and leaves the last page in place. `src/projects/funcad/Leaderboard.astro` serves the file unchanged. Change the leaderboard in its own repository: an edit here is overwritten by the next sync.
+`/funcad/leaderboard/` is the one page here that is not written by hand. `src/projects/funcad/leaderboard/index.html` is built by [thegenlab/fun-CAD-bench-leaderboard](https://github.com/thegenlab/fun-CAD-bench-leaderboard); that repository's `sync-site` workflow commits a new copy to `main` here, as `github-actions[bot]`, whenever its own `main` changes, which then deploys as usual. It pushes with a write deploy key of this repository (titled `funcadbench-leaderboard sync`) whose private half is that repository's secret `SITE_DEPLOY_KEY`; removing the key stops the sync and leaves the last page in place. `src/projects/funcad/Leaderboard.astro` serves the file unchanged. Change the leaderboard in its own repository: an edit here is overwritten by the next sync.
 
 ## Workflow versions
 
